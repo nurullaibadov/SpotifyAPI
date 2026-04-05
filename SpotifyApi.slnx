@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SpotifyApi.API/SpotifyApi.API.csproj" />
+    <Project Path="src/SpotifyApi.Application/SpotifyApi.Application.csproj" />
+    <Project Path="src/SpotifyApi.Domain/SpotifyApi.Domain.csproj" />
+    <Project Path="src/SpotifyApi.Infrastructure/SpotifyApi.Infrastructure.csproj" />
+  </Folder>
+</Solution>
